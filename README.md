@@ -29,4 +29,22 @@ You can run this project using any local web server environment like XAMPP, MAMP
 ### Installation Steps
 1. **Clone the repository** into your local server's root directory (e.g., `htdocs` for XAMPP):
    ```bash
-   git clone [https://github.com/YourUsername/erasmus_library.git](https://github.com/YourUsername/erasmus_library.git)
+   git clone https://github.com/Perdomin38/Erasmus_library.git
+   ```
+2. **Create the database:** open phpMyAdmin (or the MySQL CLI), create a database called `erasmus_library` and import `database/erasmus_library.sql`. It creates the tables and some sample books and users.
+3. **Check the connection settings** in `config/config.php` (default: `localhost`, user `root`, empty password, database `erasmus_library`).
+4. **Open the app** at `http://localhost/Erasmus_library/` and log in with one of the sample accounts, `admin@example.com` / `admin123` (admin) or `student@example.com` / `student123` (student).
+
+## 📁 Project Structure
+```text
+index.php        Public catalog + automatic return of overdue loans (45 days)
+login.php        Login / register.php  Sign-up / forgot.php  Password reset
+my_books.php     Student dashboard with active loans and due dates
+admin.php        Restricted admin dashboard
+config/          Database connection settings
+database/        MySQL dump (schema + sample data)
+assets/          Stylesheet
+```
+
+## ⚠️ Note
+This is an academic project built to practise server-side web development. Passwords are stored in plain text and the sample credentials are public, so it is **not** meant for production use.
