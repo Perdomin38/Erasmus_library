@@ -168,9 +168,9 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `email`, `pwd`, `role`) VALUES
-(5, 'perdodan@cvut.cz', '12345', 'user'),
-(6, 'admin@cvut.cz', 'admin123', 'admin'),
-(7, 'proga@cvut.cz', '123', 'user');
+(5, 'student@example.com', 'student123', 'user'),
+(6, 'admin@example.com', 'admin123', 'admin'),
+(7, 'student2@example.com', 'student123', 'user');
 
 --
 -- Índices para tablas volcadas

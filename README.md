@@ -33,7 +33,7 @@ You can run this project using any local web server environment like XAMPP, MAMP
    ```
 2. **Create the database:** open phpMyAdmin (or the MySQL CLI), create a database called `erasmus_library` and import `database/erasmus_library.sql`. It creates the tables and some sample books and users.
 3. **Check the connection settings** in `config/config.php` (default: `localhost`, user `root`, empty password, database `erasmus_library`).
-4. **Open the app** at `http://localhost/Erasmus_library/` and log in with one of the sample accounts, e.g. `admin@cvut.cz` / `admin123` (admin role).
+4. **Open the app** at `http://localhost/Erasmus_library/` and log in with one of the sample accounts, `admin@example.com` / `admin123` (admin) or `student@example.com` / `student123` (student).
 
 ## 📁 Project Structure
 ```text
